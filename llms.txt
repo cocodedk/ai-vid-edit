@@ -16,7 +16,7 @@
 - Language: Python 3.12
 - Package manager: uv
 - Architecture: Flask web app + CLI video processing pipeline
-- License: Apache-2.0
+- License: MITNC-1.0
 
 ## Key Files
 
